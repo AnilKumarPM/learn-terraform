@@ -1,6 +1,6 @@
 variable "instance_type" {
     type = string
-    # default = "t3.micro"
+     default = "t3.micro"
     description = " Instance type of EC2 "  
 
     validation {
